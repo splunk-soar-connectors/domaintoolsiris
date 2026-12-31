@@ -747,10 +747,7 @@ class DomainToolsConnector(BaseConnector):
             f"{self._rest_url}playbook_run/", data=json.dumps(data), verify=False
         )
         response.raise_for_status()
-        if response.json().get("recieved"):
-            return True
-
-        return False
+        return bool(response.json().get("recieved"))
 
     def _create_scheduled_playbook_list(self):
         self.debug_print(f"Creating scheduled playbook list: {self._scheduled_playbooks_list_name}")
@@ -787,9 +784,7 @@ class DomainToolsConnector(BaseConnector):
             verify=False,
         )
         response.raise_for_status()
-        if response.json().get("success"):
-            return True
-        return False
+        return bool(response.json().get("success"))
 
     def _is_playbok_exists(self, playbook_name: str) -> bool:
         repo, pb_name = playbook_name.split("/")
