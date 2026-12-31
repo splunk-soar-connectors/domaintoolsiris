@@ -1,7 +1,7 @@
 # DomainTools Iris Investigate
 
 Publisher: DomainTools <br>
-Connector Version: 2.2.0 <br>
+Connector Version: 2.2.1 <br>
 Product Vendor: DomainTools <br>
 Product Name: DomainTools Iris Investigate <br>
 Minimum Product Version: 7.0.0
