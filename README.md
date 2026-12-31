@@ -4,7 +4,7 @@ Publisher: DomainTools <br>
 Connector Version: 2.2.0 <br>
 Product Vendor: DomainTools <br>
 Product Name: DomainTools Iris Investigate <br>
-Minimum Product Version: 6.3.1
+Minimum Product Version: 7.0.0
 
 This app supports investigative actions to profile domain names, get risk scores, and find connected domains that share the same Whois details, web hosting profiles, SSL certificates, and more on DomainTools Iris Investigate
 
