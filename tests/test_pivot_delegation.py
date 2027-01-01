@@ -25,7 +25,7 @@ unique to that action and live in the LoadHash subclass below.
 import pytest
 
 DELEGATION_CASES = [
-    # (method,               input_param,                      pivot_type,     query_value,        preserved_key, preserved_value)
+    # Tuple fields are method, input_param, pivot_type, query_value, preserved_key and preserved_value.
     ("_reverse_lookup_ip", {"ip": "1.2.3.4"}, "ip", "1.2.3.4", "ip", "1.2.3.4"),
     (
         "_reverse_whois_email",

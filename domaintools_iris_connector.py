@@ -1,5 +1,5 @@
 # --
-# File: domaintools_iris_connector.py
+# This source file is domaintools_iris_connector.py.
 #
 # Copyright (c) 2019-2026 DomainTools, LLC
 #
